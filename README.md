@@ -40,7 +40,7 @@ Use `./install.sh --no-theme` to skip installing the themes.
 | **Lock screen** | Sequoia-themed unlock/lock screen images (`unlock.png`, `preview-unlock.png`) are included in the [Sequoia](https://github.com/adhilroshan/omarchy-sequoia) and [Sequoia Light](https://github.com/adhilroshan/omarchy-sequoia-light) themes (apply/update the theme to pick them up). |
 | **Login & boot screens** | Optional macOS Sequoia-styled SDDM login theme and Plymouth boot colors/assets, applied via `bin/apply-login-screens` (requires sudo). |
 | **Surfaces** | Menus, notifications and popups use a frosted material with light catching the top edge. |
-| **Workspaces** | The workspace strip in the menu bar is a row of dots (active/occupied/empty states) instead of numbers. |
+| **Workspaces** | The workspace strip in the menu bar displays refined numbers with an accent hairline underline for the active workspace (macOS menu-bar style). |
 | **Dock** | Hidden, for a cleaner macOS-like desktop. |
 
 ## Themes
@@ -59,7 +59,7 @@ authentic macOS Sequoia wallpapers, and lock screen unlock images.
 ~/.config/fontconfig/fonts.conf
 ~/.config/fontconfig/conf.d/99-omarchy-inter-ui.conf
 ~/.config/omarchy/plugins/artr.menu/         Spotlight-style launcher
-~/.config/omarchy/plugins/artr.workspaces/   dot-style workspace strip
+~/.config/omarchy/plugins/artr.workspaces/   number-based workspace strip
 ~/.config/omarchy/plugins/artr.osd/          macOS-styled OSD plugin
 ~/.config/hypr/looknfeel.lua                 corners, blur, opacity, view transitions
 ~/.config/hypr/input.lua                     touchpad/input settings and gestures
